@@ -1,4 +1,4 @@
-# Dangerous Growth
+# Growth 733
 
 **An evidence-graded business playbook: marketing science, unit economics, behavioural psychology and intelligence-analysis tradecraft, for Claude Code.**
 
